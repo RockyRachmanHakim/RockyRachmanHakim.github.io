@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Roki Math Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🧠 Roki Math Game</h1>
+    <div id="start-screen">
+      <input type="text" id="player-name" placeholder="Masukkan Nama" />
+      <select id="level">
+        <option value="easy">Mudah</option>
+        <option value="medium">Sedang</option>
+        <option value="hard">Sulit</option>
+      </select>
+      <button onclick="startGame()">Mulai Game</button>
+    </div>
+
+    <div id="game-screen" style="display: none;">
+      <div id="question"></div>
+      <div id="options"></div>
+      <div id="score">Skor: 0</div>
+    </div>
+
+    <div id="end-screen" style="display: none;">
+      <h2>Game Over</h2>
+      <p id="final-score"></p>
+      <button onclick="restartGame()">Main Lagi</button>
+      <h3>🏆 Leaderboard</h3>
+      <ul id="leaderboard"></ul>
+    </div>
+  </div>
+
+  <audio id="correctSound" src="https://cdn.pixabay.com/download/audio/2021/09/20/audio_5fa8f4d298.mp3?filename=correct-answer-3-6033.mp3"></audio>
+  <audio id="wrongSound" src="https://cdn.pixabay.com/download/audio/2021/09/20/audio_bf282b8d87.mp3?filename=wrong-answer-1-6029.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
